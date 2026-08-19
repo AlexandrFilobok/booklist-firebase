@@ -3,7 +3,7 @@ import Header from '../components/Header.jsx';
 import {useSelector, useDispatch} from 'react-redux';
 import {selectBooks} from '../store/booksSlice.js';
 import { collection, query, where, getDocs } from "firebase/firestore";
-import { useEffect, useState, use } from 'react';
+import { useEffect, useState } from 'react';
 import { fetchBooks } from '../store/booksSlice.js';
 
 function BooksPage() {
